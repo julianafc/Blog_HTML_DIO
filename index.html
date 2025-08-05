@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog de aprendizados HTML - DIO</title>
+
+    <style>
+        header h1{
+            padding-top: 20px;
+            text-align: center;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+        }
+
+        a:hover {
+            color: darkblue;
+        }
+
+        .voltar a{
+            color: darkblue;
+        }
+
+        footer p{
+            text-align: center;
+        }
+    </style>
+
+  </head>
+  <body>
+    <header>
+      <h1>Blog de aprendizados HTML - DIO</h1>
+      <hr />
+      <nav>
+        <ul>
+          <li><a href="#mod1">Módulo 1: Comunicação Client x Server</a></li>
+          <li>
+            <a href="#mod2">Módulo 2: Introdução do HTML na prática</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="mod1">
+        <h2>Comunicação Client x Server</h2>
+        <p>
+            A comunicação entre cliente e servidor é um dos pilares da web. O “client” (cliente) representa o dispositivo ou navegador usado por uma pessoa para acessar um site ou aplicativo, enquanto o “server” (servidor) é o computador responsável por armazenar e fornecer os dados solicitados. Sempre que um usuário acessa uma página, o navegador envia uma requisição ao servidor, que responde com os arquivos necessários, como HTML, CSS, imagens ou dados de um banco de dados.
+        </p>
+
+        <p>
+          Essa troca de informações ocorre por meio de protocolos, como o HTTP ou HTTPS, que definem como os dados são enviados e recebidos entre as partes. O servidor pode processar informações dinâmicas, como buscar dados em um banco de dados ou executar scripts de backend (em linguagens como PHP, Node.js ou Python), antes de retornar a resposta ao cliente. Já o cliente interpreta essa resposta e exibe o conteúdo de forma visual e interativa para o usuário.  
+        </p>
+
+        <p>
+            Entender essa relação é essencial para qualquer pessoa que esteja aprendendo sobre desenvolvimento web. Isso porque grande parte da arquitetura dos sites e aplicativos depende de uma divisão clara entre o que acontece no lado do cliente (frontend) e o que acontece no lado do servidor (backend). Essa separação também influencia no desempenho, segurança e escalabilidade de qualquer sistema conectado à internet.
+        </p>
+
+        <p class="voltar"><a href="#">Voltar</a></p>
+      </section>
+
+      <section id="mod2">
+        <h2>Introdução do HTML na prática</h2>
+        <p>
+            HTML é a linguagem base da web, responsável por estruturar o conteúdo das páginas que acessamos diariamente. Seu funcionamento se apoia em tags, que definem elementos como títulos, parágrafos, listas, links e muito mais. Essas tags formam a estrutura fundamental de qualquer página HTML, organizadas dentro de uma hierarquia lógica composta por elementos como <head> e <body>. Além disso, atributos são usados para complementar essas tags, oferecendo mais controle sobre o comportamento e a aparência de cada elemento.
+        </p>
+
+        <p>
+            Ferramentas como editores de código (por exemplo, o Visual Studio Code) facilitam a escrita de HTML com recursos como autocompletar e realce de sintaxe. O navegador, por sua vez, oferece o inspetor de elementos, um recurso essencial para examinar e testar diretamente o código de qualquer página da web. Executar uma página HTML é algo simples e direto: basta salvar o arquivo com a extensão correta e abri-lo no navegador, sem necessidade de instalação complexa ou servidores externos.
+        </p>
+
+        <p>
+            Entre os primeiros conceitos aprendidos estão os diferentes tipos de texto (como títulos e parágrafos), o uso de listas ordenadas ou não, e a criação de links que conectam conteúdos. Esses elementos compõem a base para uma navegação funcional e organizada. Compreender esses fundamentos permite ao iniciante construir páginas simples, mas bem estruturadas, servindo como ponto de partida para evoluções futuras com CSS, JavaScript e outras tecnologias da web.
+        </p>
+
+         <p class="voltar"><a href="#">Voltar</a></p>
+      </section>
+    </main>
+
+    <footer>
+     <p>Feito por: Juliana Figueira</p>
+    </footer>
+  </body>
+</html>
